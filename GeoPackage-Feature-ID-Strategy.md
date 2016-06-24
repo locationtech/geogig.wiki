@@ -16,7 +16,8 @@ In order to prevent an excessive amount of data from being transferred while usi
 3. Import the GeoPackage with the interchange format enabled.  This will cause the import to be based on the commit where the export happened, then merged into the current branch, or the one specified by the ``root`` parameter.
 4. Import will return the feature ID mappings for newly added features as well as the import commit and merge commit so that the client can update the GeoPackage to the state at the import commit.
 5. If the client wants to update the GeoPackage to the latest state, they can perform an export-diff?format=geopkg operation to get all of the changes between the import commit and the merge commit in a smaller GeoPackage file which can be merged with their local GeoPackage.
-    * All changes will be in the audit table of the exported GeoPackage.
+    * All features that were modified will be exported with the GeoPackage.
+    * All changes will be in a table called <tableName>_changes of the exported GeoPackage.
     * Feature ID mappings may not match up with the client's GeoPackage, so the client will need to match up changes by the GeoGig feature ID.
     * Once the local GeoPackage has been updated, the audit table should be updated with the merge commit ID and the audit log should be cleared.
 
