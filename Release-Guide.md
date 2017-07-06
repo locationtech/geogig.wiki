@@ -420,7 +420,7 @@ $ cd doc
 ```
 
 For each of the documentation sub-directories (`manual`, `manpages`, `technical`, `upgrade`, and `workshops`), edit the
-relative `source/config.py` file so the `release` and `version` values match the Release you are cutting. Example:
+relative `source/conf.py` file so the `release` and `version` values match the Release you are cutting. Example:
 
 ```
 # The short X.Y version.
