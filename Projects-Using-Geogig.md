@@ -2,3 +2,7 @@
 * [QGis Plugin](https://github.com/boundlessgeo/qgis-geogiglight-plugin)
 * [GeoServer Plugin](http://geogig.org/docs/interaction/geoserver_ui.html)
 * [Geogig for ArcGIS Pro](https://github.com/infitude/arcgis-pro-geogig-addin)
+
+## Lib
+***
+* [geogig-js](https://github.com/jlanio/geogig-js)
